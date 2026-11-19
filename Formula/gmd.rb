@@ -3,24 +3,24 @@
 class Gmd < Formula
   desc "Git client for the terminal that shows only the branches you choose"
   homepage "https://github.com/michael-reichenauer/gmd"
-  version "1.20.1474.720"
+  version "1.21.1481.487"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/michael-reichenauer/gmd/releases/download/v1.20.1474.720/gmd_osx_arm64"
-    sha256 "7e84583c6d6a96972d9f982ba2a6fcb00c7feb6b8b4375498071f14bb9f20673"
+    url "https://github.com/michael-reichenauer/gmd/releases/download/v1.21.1481.487/gmd_osx_arm64"
+    sha256 "26442a09aab63b9e186e57c3c8e59483c2a8476d35398de69cb9b756f96a2409"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/michael-reichenauer/gmd/releases/download/v1.20.1474.720/gmd_linux_arm64"
-      sha256 "0edeac1720364c30e6c9a8d26ae3703b3814e501e4ae34cbb9faab6c25b06562"
+      url "https://github.com/michael-reichenauer/gmd/releases/download/v1.21.1481.487/gmd_linux_arm64"
+      sha256 "8f1e7189282b1bdc841312a40ef577026cc4d217a3caf8a62562f7db69f4182c"
     end
     on_intel do
-      url "https://github.com/michael-reichenauer/gmd/releases/download/v1.20.1474.720/gmd_linux_x64"
-      sha256 "63a7de5dd303c4aa77e3c16153d12694f61eb6a321c5b0ae5fa25740f98c8a3f"
+      url "https://github.com/michael-reichenauer/gmd/releases/download/v1.21.1481.487/gmd_linux_x64"
+      sha256 "9f37362d09fc2e6a6445359b39b3a7b2600f2a1c05edd2bfae1cdaa5e1f89b45"
     end
   end
 
